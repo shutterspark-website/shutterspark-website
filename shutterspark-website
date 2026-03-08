@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShutterSpark - Thumbnails & Video Editing</title>
+  <style>
+    /* Basic reset */
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Arial', sans-serif; }
+    body { background: #f8f8f8; color: #333; }
+
+    header {
+      background: #ff6600; /* Bright orange for spark vibe */
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 { font-size: 2.5em; }
+
+    nav { text-align: center; margin: 10px 0; }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+    }
+    nav a:hover { color: #ff6600; }
+
+    section { padding: 50px 20px; text-align: center; }
+    h2 { margin-bottom: 20px; color: #ff6600; }
+
+    .services, .portfolio { display: flex; justify-content: center; flex-wrap: wrap; gap: 20px; }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      width: 250px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .card:hover { transform: scale(1.05); }
+
+    .card img { width: 100%; border-radius: 10px; margin-bottom: 15px; }
+
+    form {
+      max-width: 500px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    input, textarea {
+      padding: 10px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      width: 100%;
+    }
+    button {
+      padding: 10px;
+      background: #ff6600;
+      color: white;
+      border: none;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    button:hover { background: #e65c00; }
+
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>ShutterSpark</h1>
+  <p>Thumbnails & Video Editing That Click!</p>
+</header>
+
+<nav>
+  <a href="#services">Services</a>
+  <a href="#portfolio">Portfolio</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Thumbnails</h3>
+      <p>Eye-catching thumbnails to boost your views!</p>
+    </div>
+    <div class="card">
+      <h3>Video Editing</h3>
+      <p>Professional editing for YouTube, Shorts & more!</p>
+    </div>
+  </div>
+</section>
+
+<section id="portfolio">
+  <h2>Portfolio</h2>
+  <div class="portfolio">
+    <div class="card"><img src="sample1.jpg" alt="Thumbnail Sample"></div>
+    <div class="card"><img src="sample2.jpg" alt="Thumbnail Sample"></div>
+    <div class="card"><img src="sample3.jpg" alt="Thumbnail Sample"></div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <form>
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message" rows="5" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 ShutterSpark | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
